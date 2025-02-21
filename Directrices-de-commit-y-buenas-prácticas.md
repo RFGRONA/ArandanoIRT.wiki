@@ -1,6 +1,6 @@
 # Directrices para Mensajes de Commit
 
-Para mantener un historial de commits limpio y comprensible, este repositorio sigue la convención de [[Conventional Commits](https://www.google.com/url?sa=E&source=gmail&q=https://www.conventionalcommits.org/en/v1.0.0/)]. Los mensajes de commit deben estructurarse siguiendo este formato para facilitar la generación de changelogs automáticos, la comprensión rápida de los cambios y el mantenimiento del proyecto a largo plazo.
+Para mantener un historial de commits limpio y comprensible, este repositorio sigue la convención de [[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)]. Los mensajes de commit deben estructurarse siguiendo este formato para facilitar la generación de changelogs automáticos, la comprensión rápida de los cambios y el mantenimiento del proyecto a largo plazo.
 
 ## Formato del Mensaje de Commit
 
